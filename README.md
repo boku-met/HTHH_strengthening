@@ -5,7 +5,7 @@
 
  **[Ales Kuchar](https://github.com/kuchaale), Matthias Stocker, Alistair Bell, [Bruno Lehner](https://github.com/brunolehner), [Jessica Kult-Herdin](https://github.com/Jevare), Gabriel Chiodo, Timofei Sukhodolov, Eugene Rozanov, Gunter Stober, and Harald E. Rieder**
 
-Submitted to [ACP](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-406/).
+Published in [ACP](https://acp.copernicus.org/articles/26/15479/2026/).
 
 Code used to process and visualise the model and other data outputs in order to reproduce figures in the manuscript.
 Any direct access to full simulation data can be arranged by contacting the authors. All datasets already preprocessed can be found [here](https://data.mendeley.com/preview/hb3whw3nfr).
